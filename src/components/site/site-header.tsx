@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { KenosismLogo } from "@/components/brand/kenosism-logo";
+import { KenosismWordmark } from "@/components/brand/kenosism-wordmark";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -19,10 +19,7 @@ export function SiteHeader({ current }: { current?: string }) {
   return (
     <header className={cn("sticky top-0 z-20 border-b bg-paper/80 backdrop-blur-lg transition-colors", scrolled ? "border-line" : "border-transparent")}>
       <div className="mx-auto flex h-18 max-w-6xl items-center justify-between px-6 sm:px-8">
-        <a href="/" className="flex items-center gap-3 text-[15px] font-bold tracking-[0.08em]">
-          <KenosismLogo className="size-7" />
-          KENOSISM
-        </a>
+        <a href="/" aria-label="Kenosism 홈" className="text-ink"><KenosismWordmark cap={15} /></a>
         <nav className="flex items-center gap-1 text-sm font-medium">
           {NAV.map((n) => (
             <a
