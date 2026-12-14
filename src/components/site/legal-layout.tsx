@@ -19,7 +19,7 @@ export function LegalLayout({ eyebrow, title, effective, path, children }: Props
         <article
           className="mx-auto max-w-3xl px-6 pb-28 pt-12 sm:px-8
             [&_a]:border-b [&_a]:border-accent/30 [&_a]:text-accent hover:[&_a]:border-accent
-            [&_h2]:mt-12 [&_h2]:border-t [&_h2]:border-line [&_h2]:pt-8 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:tracking-tight
+            [&_h2]:mt-12 [&_h2]:scroll-mt-24 [&_h2]:border-t [&_h2]:border-line [&_h2]:pt-8 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:tracking-tight
             [&_li]:relative [&_li]:pl-5 [&_li]:before:absolute [&_li]:before:left-1 [&_li]:before:top-[0.72em] [&_li]:before:size-1.5 [&_li]:before:rounded-full [&_li]:before:border-[1.5px] [&_li]:before:border-accent
             [&_p,&_li]:mt-3 [&_p,&_li]:leading-relaxed [&_p,&_li]:text-ink-2"
         >
