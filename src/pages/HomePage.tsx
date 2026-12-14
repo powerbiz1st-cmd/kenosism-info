@@ -23,9 +23,7 @@ const TILE_MARK = logoSvgString("#f4f2ec");
 function Emblem() {
   return (
     <div className="relative size-full">
-      <div className="animate-breathe absolute inset-[6%] rounded-full bg-[radial-gradient(closest-side,rgba(53,80,214,.16),rgba(53,80,214,0))]" />
-      <div className="absolute inset-[16%] rounded-full bg-white/70 shadow-[0_40px_80px_-40px_rgba(40,35,25,.45),inset_0_0_0_1px_rgba(255,255,255,.9)] backdrop-blur-sm" />
-      <KenosismLogo className="animate-slow-spin absolute inset-[22%] text-ink drop-shadow-[0_12px_18px_rgba(0,0,0,.18)]" />
+      <KenosismLogo className="animate-slow-spin absolute inset-[14%] text-ink" />
     </div>
   );
 }

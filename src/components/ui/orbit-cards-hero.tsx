@@ -6,7 +6,7 @@
 // - Pretendard (loaded in index.html) is the only typeface; no inlined fonts
 // - below 768px a stacked layout replaces the scaled 1440px stage, so text stays readable
 
-import { useEffect, useLayoutEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import { useLayoutEffect, useRef, type CSSProperties, type ReactNode } from "react";
 
 const CSS = `
 :where(.oh *){box-sizing:border-box;margin:0;padding:0}
@@ -152,14 +152,7 @@ const CSS = `
   .oh .ohm-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.08em}
   .oh .ohm-logo svg{width:28px;height:28px}
   .oh .ohm-app{height:36px;padding:0 16px;border-radius:18px;background:#151515;color:#fff;font-size:13px;font-weight:500;display:flex;align-items:center}
-  .oh .ohm-fig{position:relative;width:min(64vw,270px);aspect-ratio:1;margin:56px auto 52px}
-  .oh .ohm-fig .ring{position:absolute;left:-12%;right:-12%;top:50%;height:40%;margin-top:-20%;border-radius:50%;border:1px solid rgba(30,30,30,.12)}
-  .oh .ohm-center{position:absolute;inset:0;z-index:2}
-  .oh .ohm-orbit{position:absolute;inset:0;pointer-events:none}
-  .oh .ohm-orbit .chip{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:7px;padding:7px 11px 7px 7px;border-radius:12px;background:#fdfdfc;box-shadow:0 0 0 1px rgba(0,0,0,.05),0 14px 28px -16px rgba(40,35,25,.4);font-size:12.5px;font-weight:600;letter-spacing:-.02em;white-space:nowrap;will-change:transform}
-  .oh .ohm-orbit .chip i{width:18px;height:18px;border-radius:6px;display:block}
-  .oh .ohm-orbit .chip.pic{padding:0;width:52px;height:38px;border-radius:10px;overflow:hidden;background:#0b0b0d}
-  .oh .ohm-orbit .chip.pic img{width:100%;height:100%;object-fit:cover}
+  .oh .ohm-fig{position:relative;width:min(58vw,240px);aspect-ratio:1;margin:48px auto 40px}
   .oh .ohm h1{text-align:center;color:#121212;word-break:keep-all}
   .oh .ohm h1 span{display:block;font-size:clamp(36px,11vw,50px);line-height:1.08;letter-spacing:-.05em;font-weight:700}
   .oh .ohm h1 span+span{font-weight:300}
@@ -309,39 +302,6 @@ export function OrbitHero({
     return () => { cancelAnimationFrame(raf); path.remove(); };
   }, [ringSeconds, panels, tileMarkSvg]);
 
-  const objs = panels.map((p) => p[4]).filter((c): c is OrbitCard | OrbitImage => typeof c === "object");
-  const cards = objs.filter((c): c is OrbitCard => "title" in c).slice(0, 5);
-  const pic = objs.find((c): c is OrbitImage => "img" in c);
-  // interleave the image tile among the cards
-  const chips: (OrbitCard | OrbitImage)[] = pic ? [...cards.slice(0, 3), pic, ...cards.slice(3)] : cards;
-  const orbitRef = useRef<HTMLDivElement>(null);
-
-  // Mobile: the chips orbit the centre figure on a flat ellipse, passing in front of and behind it.
-  useEffect(() => {
-    const box = orbitRef.current;
-    if (!box) return;
-    const els = [...box.children] as HTMLElement[];
-    const n = els.length;
-    const still = !!root.current?.classList.contains("still") || matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const place = (t: number) => {
-      const w = box.clientWidth;
-      const rx = w * 0.62, ry = w * 0.2;
-      els.forEach((el, i) => {
-        const a = t + (i / n) * Math.PI * 2;
-        const depth = Math.sin(a); // 1 = front, -1 = back
-        const sc = 0.78 + 0.22 * (depth + 1) / 2;
-        el.style.transform = `translate(-50%,-50%) translate(${Math.cos(a) * rx}px,${depth * ry}px) scale(${sc})`;
-        el.style.zIndex = depth > 0 ? "3" : "1";
-        el.style.opacity = String(0.45 + 0.55 * (depth + 1) / 2);
-      });
-    };
-    if (still) { place(0.6); return; }
-    let raf = 0;
-    const t0 = performance.now();
-    const f = (now: number) => { place(0.6 + ((now - t0) / 1000) * ((Math.PI * 2) / 28)); raf = requestAnimationFrame(f); };
-    raf = requestAnimationFrame(f);
-    return () => cancelAnimationFrame(raf);
-  }, [chips.length]);
 
   return (
     <section ref={root} className={"oh" + (className ? " " + className : "")}>
@@ -399,16 +359,7 @@ export function OrbitHero({
           <a className="ohm-logo" href="/">{logo}{brand}</a>
           <a className="ohm-app" href={navCta.href}>{navCta.label}</a>
         </div>
-        <div className="ohm-fig" aria-hidden="true">
-          <span className="ring" />
-          <div className="ohm-center">{center}</div>
-          <div className="ohm-orbit" ref={orbitRef}>
-            {chips.map((c, i) =>
-              "img" in c
-                ? <span className="chip pic" key={i}><img src={c.img} alt="" /></span>
-                : <span className="chip" key={i}><i className={"ic-" + c.tone} />{c.title}</span>)}
-          </div>
-        </div>
+        <div className="ohm-fig" aria-hidden="true">{center}</div>
         <h1><span>{titleLine1}</span><span>{titleLine2}</span></h1>
         <p>{subtitle.replace(/\n/g, " ")}</p>
         <div className="ohm-ctas">

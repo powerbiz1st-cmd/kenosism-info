@@ -1,10 +1,14 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import "@/index.css";
 import HomePage from "@/pages/HomePage";
 
-createRoot(document.getElementById("root")!).render(
+const el = document.getElementById("root")!;
+const app = (
   <StrictMode>
     <HomePage />
-  </StrictMode>,
+  </StrictMode>
 );
+// The built HTML is prerendered (scripts/prerender.mjs); in dev the root is empty.
+if (el.hasChildNodes()) hydrateRoot(el, app);
+else createRoot(el).render(app);
