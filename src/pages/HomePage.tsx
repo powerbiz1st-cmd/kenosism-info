@@ -1,7 +1,6 @@
 import { ArrowDown, ArrowRight, Globe, Mail, ShieldCheck, Smartphone, MonitorSmartphone } from "lucide-react";
 import { OrbitHero, type OrbitPanel } from "@/components/ui/orbit-cards-hero";
 import { KenosismLogo, logoSvgString } from "@/components/brand/kenosism-logo";
-import { KenosismWordmark } from "@/components/brand/kenosism-wordmark";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SoundCoachSection } from "@/components/site/soundcoach-section";
 import { useReveal } from "@/hooks/use-reveal";
@@ -56,8 +55,8 @@ export default function HomePage() {
   return (
     <>
       <OrbitHero
-        brand=""
-        logo={<KenosismWordmark cap={19} />}
+        brand="KENOSISM"
+        logo={<KenosismLogo />}
         center={<Emblem />}
         tileMarkSvg={TILE_MARK}
         nav={[
@@ -70,7 +69,7 @@ export default function HomePage() {
         navCta={{ label: "문의하기", href: "#contact" }}
         titleLine1="Empty our view,"
         titleLine2="fill it with yours."
-        subtitle={"Kenosism은 만드는 사람의 고집을 비우고, 고객의 관점으로 필요한 것을 채워\n모바일 앱과 웹 서비스를 만드는 소프트웨어 스튜디오입니다."}
+        subtitle={"KENOSISM은 만드는 사람의 고집을 비우고, 고객의 관점으로 필요한 것을 채워\n모바일 앱과 웹 서비스를 만드는 소프트웨어 스튜디오입니다."}
         primaryCta={{ label: "문의하기", href: "#contact" }}
         secondaryCta={{ label: "회사 소개", href: "#about", icon: <ArrowDown strokeWidth={2.4} /> }}
         leftCard={{ title: "Empty first,\nthen fill.", text: "We set aside our answers\nand listen to yours." }}
@@ -96,7 +95,7 @@ export default function HomePage() {
             <div className="reveal">
               <Eyebrow>About</Eyebrow>
               <h2 className="mt-5 text-3xl font-bold leading-snug tracking-tight sm:text-4xl">비워야,<br />고객이 보입니다.</h2>
-              <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">'Kenosism'은 '비움'을 뜻하는 그리스어 kenosis에서 출발했습니다. 만드는 사람의 익숙한 생각과 고집을 먼저 비우고, 그 자리를 고객의 관점으로 채워 정말 쓰고 싶은 제품을 만듭니다.</p>
+              <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">'KENOSISM'은 '비움'을 뜻하는 그리스어 kenosis에서 출발했습니다. 만드는 사람의 익숙한 생각과 고집을 먼저 비우고, 그 자리를 고객의 관점으로 채워 정말 쓰고 싶은 제품을 만듭니다.</p>
             </div>
           </div>
         </section>
@@ -164,7 +163,7 @@ export default function HomePage() {
                 </a>
               </div>
               <dl className="relative grid grid-cols-[88px_1fr] self-end text-[15.5px] [&>*]:border-b [&>*]:border-white/12 [&>*]:py-4.5">
-                <dt className="text-white/45">상호</dt><dd className="text-white">Kenosism (케노시즘)</dd>
+                <dt className="text-white/45">상호</dt><dd className="text-white">KENOSISM (케노시즘)</dd>
                 <dt className="text-white/45">웹사이트</dt><dd className="text-white">https://kenosism.com</dd>
                 <dt className="text-white/45">이메일</dt>
                 <dd><a href={`mailto:${MAIL}`} className="break-all border-b border-white/35 text-white transition-colors hover:border-[#9fb0ff] hover:text-[#9fb0ff]">{MAIL}</a></dd>

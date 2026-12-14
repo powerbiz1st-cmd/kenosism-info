@@ -5,7 +5,7 @@ const MAIL = "kenosism.official@gmail.com";
 export default function PrivacyPage() {
   return (
     <LegalLayout eyebrow="Privacy Policy" title="개인정보처리방침" effective="시행일: 2026년 12월 14일" path="/privacy.html">
-      <p className="text-lg">Kenosism(이하 "회사")은 회사가 제공하는 모바일 앱 및 웹 서비스(이하 "서비스") 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.</p>
+      <p className="text-lg">KENOSISM(이하 "회사")은 회사가 제공하는 모바일 앱 및 웹 서비스(이하 "서비스") 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.</p>
       <h2>1. 수집하는 개인정보</h2>
       <ul>
         <li>Google 등 소셜 계정 로그인 시: 이름, 이메일 주소, 프로필 사진</li>

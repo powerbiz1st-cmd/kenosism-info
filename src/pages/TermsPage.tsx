@@ -6,7 +6,7 @@ export default function TermsPage() {
   return (
     <LegalLayout eyebrow="Terms of Service" title="이용약관" effective="시행일: 2026년 12월 14일" path="/terms.html">
       <h2 className="!mt-0 !border-0 !pt-0">제1조 (목적)</h2>
-      <p>본 약관은 Kenosism(이하 "회사")이 제공하는 모바일 앱 및 웹 서비스(이하 "서비스")의 이용 조건과 절차, 회사와 이용자의 권리·의무를 규정합니다.</p>
+      <p>본 약관은 KENOSISM(이하 "회사")이 제공하는 모바일 앱 및 웹 서비스(이하 "서비스")의 이용 조건과 절차, 회사와 이용자의 권리·의무를 규정합니다.</p>
       <h2>제2조 (약관의 효력)</h2>
       <p>이용자는 서비스를 이용함으로써 본 약관에 동의한 것으로 봅니다. 회사는 필요 시 약관을 변경할 수 있으며, 변경 내용은 이 페이지에 공지합니다.</p>
       <h2>제3조 (이용자의 의무)</h2>

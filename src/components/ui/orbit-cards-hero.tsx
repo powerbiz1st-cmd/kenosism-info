@@ -17,6 +17,7 @@ const CSS = `
 
 /* nav */
 .oh .logo{left:84px;top:27px;display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;letter-spacing:.08em;line-height:34px}
+.oh .logo svg{width:34px;height:34px}
 .oh .menu{left:50%;top:26px;transform:translateX(-50%);height:38px;border-radius:19px;background:#fbfaf7;box-shadow:inset 0 0 0 1px #ebe9e4,0 1px 2px rgba(0,0,0,.03);display:flex;align-items:center;gap:2px;padding:0 4px}
 .oh .menu a{height:30px;padding:0 18px;border-radius:15px;display:grid;place-items:center;font-size:13.4px;font-weight:500;color:#1b1b1b;letter-spacing:-.01em;transition:background .25s,box-shadow .25s}
 .oh .menu a:hover{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 4px 10px -4px rgba(0,0,0,.08)}
@@ -149,6 +150,7 @@ const CSS = `
   .oh .ohm{display:block;position:relative;padding:22px 22px 56px;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#111;word-break:keep-all;overflow:hidden}
   .oh .ohm-top{display:flex;align-items:center;justify-content:space-between}
   .oh .ohm-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.08em}
+  .oh .ohm-logo svg{width:28px;height:28px}
   .oh .ohm-app{height:36px;padding:0 16px;border-radius:18px;background:#151515;color:#fff;font-size:13px;font-weight:500;display:flex;align-items:center}
   .oh .ohm-fig{position:relative;width:min(78vw,320px);aspect-ratio:1;margin:44px auto 34px}
   .oh .ohm-fig .ring{position:absolute;inset:-9%;border-radius:50%;border:1px solid rgba(30,30,30,.1);transform:rotateX(70deg)}

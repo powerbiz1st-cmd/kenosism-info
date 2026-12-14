@@ -1,11 +1,11 @@
 import { LOGO_PATH, LOGO_VIEWBOX } from "./logo-path";
 
-type Props = { className?: string; title?: string; style?: React.CSSProperties };
+type Props = { className?: string; title?: string };
 
 /** The Kenosism mark: a ring of thorns around an empty centre (kenosis, "emptying"). Uses currentColor. */
-export function KenosismLogo({ className, title, style }: Props) {
+export function KenosismLogo({ className, title }: Props) {
   return (
-    <svg viewBox={LOGO_VIEWBOX} className={className} style={style} role={title ? "img" : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
+    <svg viewBox={LOGO_VIEWBOX} className={className} role={title ? "img" : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
       <path fill="currentColor" fillRule="evenodd" d={LOGO_PATH} />
     </svg>
   );
