@@ -79,7 +79,7 @@ export default function HomePage() {
           icons: [<Smartphone key="m" />, <MonitorSmartphone key="d" />, <Globe key="w" />],
         }}
         badgeText="EMPTY TO FILL • KENOSISM —"
-        leftNote={<><em>kenosis</em><br />Greek for “emptying”</>}
+        leftNote={<><em>κένωσις</em><br />kenosis + ism</>}
         rightNote={"Empty first.\nFill with care."}
         panels={PANELS}
       />
@@ -89,13 +89,17 @@ export default function HomePage() {
         <section id="about" className="border-t border-line py-28 sm:py-36">
           <div className="mx-auto grid max-w-6xl items-center gap-14 px-6 sm:px-8 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
             <div className="reveal">
-              <div className="text-[clamp(64px,9vw,128px)] font-extrabold leading-[0.95] tracking-[-0.05em]">kenosis</div>
-              <div className="mt-5 flex items-center gap-3 text-xl text-muted"><span className="font-semibold text-ink">비움</span><span className="h-px w-8 bg-line" /><span>그리고 채움</span></div>
+              <div lang="el" className="font-greek text-[clamp(64px,9vw,128px)] leading-[0.95] tracking-tight">κένωσις</div>
+              <div className="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xl text-muted">
+                <span className="font-semibold text-ink">kenosis</span><span>+</span><span className="font-semibold text-ink">ism</span>
+                <span>=</span><span className="font-bold tracking-[0.06em] text-ink">KENOSISM</span>
+              </div>
+              <div className="mt-2 text-[15px] text-muted">비움을 뜻하는 그리스어에 '주의·방식'을 뜻하는 -ism을 더한 이름</div>
             </div>
             <div className="reveal">
               <Eyebrow>About</Eyebrow>
               <h2 className="mt-5 text-3xl font-bold leading-snug tracking-tight sm:text-4xl">비워야,<br />고객이 보입니다.</h2>
-              <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">'KENOSISM'은 '비움'을 뜻하는 그리스어 kenosis에서 출발했습니다. 만드는 사람의 익숙한 생각과 고집을 먼저 비우고, 그 자리를 고객의 관점으로 채워 정말 쓰고 싶은 제품을 만듭니다.</p>
+              <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">'KENOSISM'은 '비움'을 뜻하는 그리스어 kenosis(κένωσις)에 -ism을 더해 만든 이름입니다. 만드는 사람의 익숙한 생각과 고집을 먼저 비우고, 그 자리를 고객의 관점으로 채워 정말 쓰고 싶은 제품을 만듭니다.</p>
             </div>
           </div>
         </section>

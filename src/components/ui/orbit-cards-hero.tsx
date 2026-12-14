@@ -97,7 +97,7 @@ const CSS = `
 /* corners */
 .oh .tl-line{left:84px;top:771px;width:29px;height:2px;background:#d9d7d2;border-radius:1px}
 .oh .noteL{left:84px;top:787px;font-size:15.5px;line-height:22px;color:#5f5e59;letter-spacing:-.01em}
-.oh .noteL em{font-style:normal;font-weight:700;font-size:20px;letter-spacing:-.02em;color:#151515}
+.oh .noteL em{font-family:"Times New Roman",Times,"Noto Serif",Georgia,serif;font-style:normal;font-weight:400;font-size:23px;color:#151515}
 .oh .br-star{left:1271px;top:771px;width:22px;height:24px}
 .oh .br-line{left:1224px;top:814px;width:28px;height:2px;background:#d9d7d2;border-radius:1px}
 .oh .noteR{left:1270px;top:808px;font-size:16.2px;line-height:21px;color:#5f5e59;letter-spacing:-.01em}
