@@ -19,9 +19,9 @@ export function SiteHeader({ current }: { current?: string }) {
   return (
     <header className={cn("sticky top-0 z-20 border-b bg-paper/80 backdrop-blur-lg transition-colors", scrolled ? "border-line" : "border-transparent")}>
       <div className="mx-auto flex h-18 max-w-6xl items-center justify-between px-6 sm:px-8">
-        <a href="/" className="flex items-center gap-2.5 text-lg font-semibold tracking-tight">
+        <a href="/" className="flex items-center gap-3 text-[15px] font-bold tracking-[0.08em]">
           <KenosismLogo className="size-7" />
-          Kenosism
+          KENOSISM
         </a>
         <nav className="flex items-center gap-1 text-sm font-medium">
           {NAV.map((n) => (
