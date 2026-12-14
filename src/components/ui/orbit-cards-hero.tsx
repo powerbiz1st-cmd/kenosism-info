@@ -55,8 +55,8 @@ const CSS = `
 .oh .pn.accent{background:linear-gradient(135deg,#c9d3ff,#6f86f0 55%,#3550d6)}
 .oh .pn.drk{background:linear-gradient(90deg,#2c2c2c,#8d8d8d 65%,#d9d9d7)}
 .oh .pn .ct{position:absolute;inset:0;transition:opacity .35s}
-.oh .pn.img{background:#0b0b0d;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);display:grid;place-items:center}
-.oh .pn.img img{height:92%;width:auto;max-width:70%;object-fit:contain}
+.oh .pn.img{background:#0b0b0d;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.oh .pn.img img{position:absolute;left:50%;top:50%;height:118%;width:auto;transform:translate(-50%,-50%);pointer-events:none}
 .oh .bk .pn.img img{opacity:0}
 .oh .pn.ink .mk{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;opacity:.9}
 .oh .bk .pn .ct,.oh .bk .pn .mk{opacity:0}
