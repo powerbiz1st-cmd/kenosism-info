@@ -86,8 +86,8 @@ export default function HomePage() {
 
       <main>
         {/* About */}
-        <section id="about" className="border-t border-line py-28 sm:py-36">
-          <div className="mx-auto grid max-w-6xl items-center gap-14 px-6 sm:px-8 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
+        <section id="about" className="border-t border-line py-20 sm:py-28 lg:py-36">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 sm:px-8 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
             <div className="reveal">
               <div lang="el" className="font-greek text-[clamp(64px,9vw,128px)] leading-[0.95] tracking-tight">κένωσις</div>
               <div className="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xl text-muted">
@@ -105,7 +105,7 @@ export default function HomePage() {
         </section>
 
         {/* Services */}
-        <section id="services" className="border-t border-line py-28 sm:py-36">
+        <section id="services" className="border-t border-line py-20 sm:py-28 lg:py-36">
           <div className="mx-auto max-w-6xl px-6 sm:px-8">
             <div className="reveal grid gap-4 lg:grid-cols-[280px_1fr] lg:gap-12">
               <Eyebrow>What we do</Eyebrow>
@@ -114,15 +114,17 @@ export default function HomePage() {
                 <p className="mt-4 max-w-xl text-[17px] text-muted">기획부터 개발, 운영까지 직접 책임지며 오래 쓸 수 있는 도구를 만듭니다.</p>
               </div>
             </div>
-            <div className="mt-16 grid gap-4 md:grid-cols-3">
+            <div className="mt-10 grid gap-3 md:mt-16 md:grid-cols-3 md:gap-4">
               {SERVICES.map(({ icon: Icon, title, text }, i) => (
-                <article key={title} className="reveal group relative rounded-3xl border border-line bg-white p-8 transition duration-500 hover:-translate-y-1 hover:shadow-[0_24px_48px_-28px_rgba(18,19,22,.3)]">
-                  <span className="absolute right-7 top-6 text-sm font-semibold tabular-nums text-muted/60">0{i + 1}</span>
-                  <div className="grid size-12 place-items-center rounded-2xl bg-accent/10 text-accent transition-colors group-hover:bg-accent group-hover:text-white">
+                <article key={title} className="reveal group relative flex items-start gap-4 rounded-3xl border border-line bg-white p-5 transition md:block md:p-8 duration-500 hover:-translate-y-1 hover:shadow-[0_24px_48px_-28px_rgba(18,19,22,.3)]">
+                  <span className="absolute right-5 top-5 text-xs md:right-7 md:top-6 md:text-sm font-semibold tabular-nums text-muted/60">0{i + 1}</span>
+                  <div className="grid size-11 shrink-0 place-items-center rounded-2xl md:size-12 bg-accent/10 text-accent transition-colors group-hover:bg-accent group-hover:text-white">
                     <Icon className="size-5.5" strokeWidth={1.7} />
                   </div>
-                  <h3 className="mt-14 text-lg font-semibold tracking-tight">{title}</h3>
-                  <p className="mt-2 text-[15px] leading-relaxed text-muted">{text}</p>
+                  <div>
+                    <h3 className="mt-0.5 text-lg font-semibold tracking-tight md:mt-14">{title}</h3>
+                    <p className="mt-1 pr-4 text-[15px] leading-relaxed text-muted md:mt-2 md:pr-0">{text}</p>
+                  </div>
                 </article>
               ))}
             </div>
@@ -132,19 +134,19 @@ export default function HomePage() {
         <SoundCoachSection />
 
         {/* Principles */}
-        <section id="principles" className="border-t border-line py-28 sm:py-36">
+        <section id="principles" className="border-t border-line py-20 sm:py-28 lg:py-36">
           <div className="mx-auto max-w-6xl px-6 sm:px-8">
             <div className="reveal grid gap-4 lg:grid-cols-[280px_1fr] lg:gap-12">
               <Eyebrow>Principles</Eyebrow>
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">비우고, 듣고, 채웁니다.</h2>
             </div>
-            <ul className="mt-14 border-t border-ink/15">
+            <ul className="mt-10 border-t border-ink/15 md:mt-14">
               {PRINCIPLES.map((p) => (
-                <li key={p.title} className="reveal grid gap-2 border-b border-ink/15 py-8 lg:grid-cols-[280px_1fr] lg:items-baseline lg:gap-12">
+                <li key={p.title} className="reveal grid gap-2 border-b border-ink/15 py-6 md:py-8 lg:grid-cols-[280px_1fr] lg:items-baseline lg:gap-12">
                   <h3 className="flex items-baseline gap-4 text-xl font-semibold tracking-tight">
                     <span className="text-sm font-semibold tabular-nums text-accent">{p.n}</span>{p.title}
                   </h3>
-                  <p className="text-[16.5px] text-muted">{p.text}</p>
+                  <p className="text-[15.5px] leading-relaxed text-muted md:text-[16.5px]">{p.text}</p>
                 </li>
               ))}
             </ul>
@@ -152,9 +154,9 @@ export default function HomePage() {
         </section>
 
         {/* Contact */}
-        <section id="contact" className="border-t border-line py-28 sm:py-36">
+        <section id="contact" className="border-t border-line py-20 sm:py-28 lg:py-36">
           <div className="mx-auto max-w-6xl px-6 sm:px-8">
-            <div className="reveal relative grid gap-12 overflow-hidden rounded-[28px] bg-ink px-7 py-14 text-[#e9e8e3] sm:px-16 sm:py-18 lg:grid-cols-[1.1fr_1fr]">
+            <div className="reveal relative grid gap-12 overflow-hidden rounded-[28px] bg-ink px-6 py-12 text-[#e9e8e3] sm:px-16 sm:py-18 lg:grid-cols-[1.1fr_1fr]">
               <KenosismLogo className="animate-slow-spin pointer-events-none absolute -bottom-40 -right-32 size-[460px] text-white/[0.05]" />
               <div className="relative">
                 <Eyebrow className="text-white/50">Contact</Eyebrow>
@@ -166,11 +168,11 @@ export default function HomePage() {
                   <Mail className="size-4" /> 이메일 보내기 <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
                 </a>
               </div>
-              <dl className="relative grid grid-cols-[88px_1fr] self-end text-[15.5px] [&>*]:border-b [&>*]:border-white/12 [&>*]:py-4.5">
-                <dt className="text-white/45">상호</dt><dd className="text-white">KENOSISM (케노시즘)</dd>
-                <dt className="text-white/45">웹사이트</dt><dd className="text-white">https://kenosism.com</dd>
-                <dt className="text-white/45">이메일</dt>
-                <dd><a href={`mailto:${MAIL}`} className="break-all border-b border-white/35 text-white transition-colors hover:border-[#9fb0ff] hover:text-[#9fb0ff]">{MAIL}</a></dd>
+              <dl className="relative self-end text-[15.5px] [&>div]:flex [&>div]:flex-col [&>div]:gap-1 [&>div]:border-b [&>div]:border-white/12 [&>div]:py-4 sm:[&>div]:flex-row sm:[&>div]:gap-0 sm:[&>div]:py-4.5 [&_dt]:text-[13px] [&_dt]:text-white/45 sm:[&_dt]:w-[88px] sm:[&_dt]:shrink-0 sm:[&_dt]:text-[15.5px]">
+                <div><dt>상호</dt><dd className="text-white">KENOSISM (케노시즘)</dd></div>
+                <div><dt>웹사이트</dt><dd className="text-white">https://kenosism.com</dd></div>
+                <div><dt>이메일</dt>
+                <dd><a href={`mailto:${MAIL}`} className="border-b border-white/35 text-white transition-colors hover:border-[#9fb0ff] hover:text-[#9fb0ff]">{MAIL}</a></dd></div>
               </dl>
             </div>
           </div>
