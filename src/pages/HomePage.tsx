@@ -67,19 +67,19 @@ export default function HomePage() {
           { label: "개인정보처리방침", href: "/privacy.html" },
         ]}
         navCta={{ label: "문의하기", href: "#contact" }}
-        titleLine1="먼저 비우고,"
-        titleLine2="고객의 자리에서 채웁니다."
+        titleLine1="Empty our view,"
+        titleLine2="fill it with yours."
         subtitle={"Kenosism은 만드는 사람의 고집을 비우고, 고객의 관점으로 필요한 것을 채워\n모바일 앱과 웹 서비스를 만드는 소프트웨어 스튜디오입니다."}
         primaryCta={{ label: "문의하기", href: "#contact" }}
         secondaryCta={{ label: "회사 소개", href: "#about", icon: <ArrowDown strokeWidth={2.4} /> }}
-        leftCard={{ title: "비워야\n채울 수 있습니다.", text: "익숙한 답을 내려놓고\n고객의 이야기부터 듣습니다." }}
+        leftCard={{ title: "Empty first,\nthen fill.", text: "We set aside our answers\nand listen to yours." }}
         rightCard={{
-          title: "Android · iOS\n그리고 Web.",
-          text: "직접 기획하고\n개발·운영합니다.",
+          title: "Android, iOS\nand the Web.",
+          text: "Planned, built and\nrun in-house.",
           icons: [<Smartphone key="m" />, <MonitorSmartphone key="d" />, <Globe key="w" />],
         }}
         badgeText="EMPTY TO FILL • KENOSISM —"
-        leftNote={<><em>kenosis</em><br />'비움'에서 출발한 이름</>}
+        leftNote={<><em>kenosis</em><br />Greek for “emptying”</>}
         rightNote={"Empty first.\nFill with care."}
         panels={PANELS}
       />

@@ -26,11 +26,11 @@ const CSS = `
 .oh .app:hover svg{transform:translate(2px,-2px)}
 
 /* headline */
-.oh .h1{left:0;right:0;top:128px;text-align:center;color:#121212;word-break:keep-all}
-.oh .h1 .l1,.oh .h1 .l2{display:block;font-size:78px;line-height:92px;letter-spacing:-.045em}
+.oh .h1{left:0;right:0;top:122px;text-align:center;color:#121212;word-break:keep-all}
+.oh .h1 .l1,.oh .h1 .l2{display:block;font-size:90px;line-height:96px;letter-spacing:-.05em}
 .oh .h1 .l1{font-weight:700}
 .oh .h1 .l2{font-weight:300;color:#2b2d33}
-.oh .sub{left:0;right:0;top:325px;text-align:center;font-size:16.5px;line-height:25px;color:#5f5e59;letter-spacing:-.01em}
+.oh .sub{left:0;right:0;top:338px;text-align:center;font-size:16.5px;line-height:25px;color:#5f5e59;letter-spacing:-.01em}
 .oh .btn{top:398px;height:48px;padding:0 24px;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:15.5px;font-weight:500;letter-spacing:-.015em;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.4,.5,1)}
 .oh .btn:hover{transform:translateY(-2px)}
 .oh .ctas{left:0;right:0;top:398px;display:flex;justify-content:center;gap:14px}
@@ -157,7 +157,7 @@ const CSS = `
   .oh .ohm-fig .chip{position:absolute;padding:8px 12px;border-radius:12px;background:#fdfdfc;box-shadow:0 0 0 1px rgba(0,0,0,.05),0 14px 28px -16px rgba(40,35,25,.35);font-size:12.5px;font-weight:600;letter-spacing:-.02em;animation:oh-floatA 6s ease-in-out infinite}
   .oh .ohm-fig .chip:nth-of-type(2){left:-6%;top:8%}.oh .ohm-fig .chip:nth-of-type(3){right:-8%;top:30%;animation-delay:-2s}.oh .ohm-fig .chip:nth-of-type(4){left:4%;bottom:2%;animation-delay:-4s}
   .oh .ohm h1{text-align:center;color:#121212;word-break:keep-all}
-  .oh .ohm h1 span{display:block;font-size:clamp(30px,8.6vw,40px);line-height:1.2;letter-spacing:-.045em;font-weight:700}
+  .oh .ohm h1 span{display:block;font-size:clamp(36px,11vw,50px);line-height:1.08;letter-spacing:-.05em;font-weight:700}
   .oh .ohm h1 span+span{font-weight:300}
   .oh .ohm p{text-align:center;color:#5f5e59;font-size:15px;line-height:1.6;margin:18px auto 0;max-width:340px}
   .oh .ohm-ctas{display:flex;flex-direction:column;gap:10px;margin-top:28px}
